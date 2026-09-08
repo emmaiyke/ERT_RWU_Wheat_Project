@@ -1,0 +1,1487 @@
+
+
+ >> R  2    R e s i s t i v i t y   I n v e r s i o n   v4.02 <<
+
+ >> D a t e : 27 - 04 - 2024
+ >> My beautiful survey                                                             
+ >> I n v e r s e   S o l u t i o n   S e l e c t e d <<
+ >> Reading start resistivity from Start_res.dat                 
+ >> R e g u l a r i s e d   T y p e <<
+ >>   L i n e a r    F i l t e r    <<
+ >> T r u e - D a t a   I n v e r s i o n <<
+ >> D i f f e r e n c e    R e g u l a r i s a t i o n <<
+ >> D a t a   w e i g h t s   w i l l   b e  m o d i f i e d <<
+ >> D a t a   w e i g h t   t o   b e   r e a d   f r o m   d a t a   f i l e <<
+
+
+ Processing dataset   1
+
+
+ Measurements read:   794     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.31307E+02
+
+ >> Total Memory required is:          0.069 Gb
+
+   Iteration   1
+     Initial RMS Misfit:         0.00       Number of data ignored:     0
+     FATAL:  Initial RMS shows solution !
+         Your data error estimates (e.g. a_wgt and b_wgt) are too high
+
+
+ Processing dataset   2
+
+
+ Measurements read:   790     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.31293E+02
+
+   Iteration   1
+     Initial RMS Misfit:         1.60       Number of data ignored:     0
+     Alpha:         482.888   RMS Misfit:        0.23  Roughness:        0.211
+     Step length set to   1.00000
+     Final RMS Misfit:        0.23
+     Step length set to   0.40112
+     Final RMS Misfit:        1.00
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset   3
+
+
+ Measurements read:   790     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.31293E+02
+
+   Iteration   1
+     Initial RMS Misfit:         1.60       Number of data ignored:     0
+     Alpha:         482.888   RMS Misfit:        0.23  Roughness:        0.211
+     Step length set to   1.00000
+     Final RMS Misfit:        0.23
+     Step length set to   0.40112
+     Final RMS Misfit:        1.00
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset   4
+
+
+ Measurements read:   774     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.31570E+02
+
+   Iteration   1
+     Initial RMS Misfit:         4.18       Number of data ignored:     0
+     Alpha:         466.557   RMS Misfit:        0.68  Roughness:        1.494
+     Step length set to   1.00000
+     Final RMS Misfit:        0.68
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset   5
+
+
+ Measurements read:   774     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.31570E+02
+
+   Iteration   1
+     Initial RMS Misfit:         4.18       Number of data ignored:     0
+     Alpha:         466.557   RMS Misfit:        0.68  Roughness:        1.494
+     Step length set to   1.00000
+     Final RMS Misfit:        0.68
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset   6
+
+
+ Measurements read:   776     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.32015E+02
+
+   Iteration   1
+     Initial RMS Misfit:         4.78       Number of data ignored:     0
+     Alpha:         461.817   RMS Misfit:        0.71  Roughness:        1.658
+     Step length set to   1.00000
+     Final RMS Misfit:        0.71
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset   7
+
+
+ Measurements read:   776     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.32015E+02
+
+   Iteration   1
+     Initial RMS Misfit:         4.78       Number of data ignored:     0
+     Alpha:         461.817   RMS Misfit:        0.71  Roughness:        1.658
+     Step length set to   1.00000
+     Final RMS Misfit:        0.71
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset   8
+
+
+ Measurements read:   778     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.32333E+02
+
+   Iteration   1
+     Initial RMS Misfit:         5.28       Number of data ignored:     0
+     Alpha:         457.878   RMS Misfit:        0.75  Roughness:        1.779
+     Step length set to   1.00000
+     Final RMS Misfit:        0.75
+
+ Cannot fit quadratic through step lengths
+     Step length set to   1.00000
+     Final RMS Misfit:        0.75
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset   9
+
+
+ Measurements read:   778     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.32333E+02
+
+   Iteration   1
+     Initial RMS Misfit:         5.28       Number of data ignored:     0
+     Alpha:         457.878   RMS Misfit:        0.75  Roughness:        1.779
+     Step length set to   1.00000
+     Final RMS Misfit:        0.75
+
+ Cannot fit quadratic through step lengths
+     Step length set to   1.00000
+     Final RMS Misfit:        0.75
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  10
+
+
+ Measurements read:   776     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.32596E+02
+
+   Iteration   1
+     Initial RMS Misfit:         5.67       Number of data ignored:     0
+     Alpha:         455.924   RMS Misfit:        0.78  Roughness:        1.932
+     Step length set to   1.00000
+     Final RMS Misfit:        0.78
+
+ Cannot fit quadratic through step lengths
+     Step length set to   1.00000
+     Final RMS Misfit:        0.78
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  11
+
+
+ Measurements read:   770     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.32730E+02
+
+   Iteration   1
+     Initial RMS Misfit:        42.28       Number of data ignored:     0
+     Alpha:         447.786   RMS Misfit:       59.83  Roughness:       76.165
+     Alpha:         207.844   RMS Misfit:       64.92  Roughness:      194.002
+     Step length set to   0.50000
+     Final RMS Misfit:       39.24
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         8.01       Number of data ignored:     0
+     Alpha:         300.692   RMS Misfit:        7.30  Roughness:        8.949
+     Alpha:         139.569   RMS Misfit:        7.28  Roughness:       10.744
+     Alpha:          64.782   RMS Misfit:        7.31  Roughness:       12.662
+     Step length set to   1.00000
+     Final RMS Misfit:        7.28
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         1.67       Number of data ignored:     0
+     Alpha:          75.020   RMS Misfit:        1.49  Roughness:        9.527
+     Alpha:          34.821   RMS Misfit:        1.45  Roughness:       10.867
+     Alpha:          16.163   RMS Misfit:        1.44  Roughness:       12.145
+     Alpha:           7.502   RMS Misfit:        1.43  Roughness:       13.603
+     Alpha:           3.482   RMS Misfit:        1.43  Roughness:       15.632
+     Step length set to   1.00000
+     Final RMS Misfit:        1.43
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  12
+
+
+ Measurements read:   778     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.33254E+02
+
+   Iteration   1
+     Initial RMS Misfit:         6.85       Number of data ignored:     0
+     Alpha:         449.064   RMS Misfit:        0.94  Roughness:        2.336
+     Step length set to   1.00000
+     Final RMS Misfit:        0.94
+
+ Cannot fit quadratic through step lengths
+     Step length set to   1.00000
+     Final RMS Misfit:        0.94
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  13
+
+
+ Measurements read:   778     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.33345E+02
+
+   Iteration   1
+     Initial RMS Misfit:         6.84       Number of data ignored:     0
+     Alpha:         450.089   RMS Misfit:        0.93  Roughness:        2.294
+     Step length set to   1.00000
+     Final RMS Misfit:        0.93
+
+ Cannot fit quadratic through step lengths
+     Step length set to   1.00000
+     Final RMS Misfit:        0.93
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  14
+
+
+ Measurements read:   778     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.33140E+02
+
+   Iteration   1
+     Initial RMS Misfit:         6.11       Number of data ignored:     0
+     Alpha:         455.655   RMS Misfit:        0.82  Roughness:        2.002
+     Step length set to   1.00000
+     Final RMS Misfit:        0.82
+
+ Cannot fit quadratic through step lengths
+     Step length set to   1.00000
+     Final RMS Misfit:        0.82
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  15
+
+
+ Measurements read:   734     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.33850E+02
+
+   Iteration   1
+     Initial RMS Misfit:         7.10       Number of data ignored:     0
+     Alpha:         445.991   RMS Misfit:        1.02  Roughness:        2.585
+     Alpha:         207.011   RMS Misfit:        1.00  Roughness:        3.658
+     Step length set to   1.00000
+     Final RMS Misfit:        1.00
+
+ Cannot fit quadratic through step lengths
+     Step length set to   1.00000
+     Final RMS Misfit:        1.00
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  16
+
+
+ Measurements read:   751     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.37052E+02
+
+   Iteration   1
+     Initial RMS Misfit:       168.65       Number of data ignored:     0
+     Alpha:         436.084   RMS Misfit:      168.72  Roughness:      242.748
+     Alpha:         202.412   RMS Misfit:      169.16  Roughness:      732.478
+     Step length set to   0.50000
+     Final RMS Misfit:      168.24
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:        57.86       Number of data ignored:     0
+     Alpha:         331.825   RMS Misfit:       57.39  Roughness:       22.518
+     Alpha:         154.020   RMS Misfit:       57.22  Roughness:       54.791
+     Alpha:          71.490   RMS Misfit:       57.63  Roughness:      147.103
+     Step length set to   1.00000
+     Final RMS Misfit:       57.22
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:        22.15       Number of data ignored:     0
+     Alpha:         106.115   RMS Misfit:       22.20  Roughness:       90.430
+     Alpha:          49.254   RMS Misfit:       22.61  Roughness:      190.921
+     Step length set to   0.50000
+     Final RMS Misfit:       21.72
+     Updated data weights
+
+   Iteration   4
+     Initial RMS Misfit:         8.34       Number of data ignored:     0
+     Alpha:          66.077   RMS Misfit:        8.28  Roughness:       30.692
+     Alpha:          30.670   RMS Misfit:        7.92  Roughness:       55.566
+     Alpha:          14.236   RMS Misfit:        7.84  Roughness:      120.541
+     Alpha:           6.608   RMS Misfit:        8.26  Roughness:      265.586
+     Step length set to   1.00000
+     Final RMS Misfit:        7.84
+     Updated data weights
+
+   Iteration   5
+     Initial RMS Misfit:         2.91       Number of data ignored:     0
+     Alpha:           7.950   RMS Misfit:        2.96  Roughness:       45.238
+     Alpha:           3.690   RMS Misfit:        2.66  Roughness:       70.526
+     Alpha:           1.713   RMS Misfit:        2.68  Roughness:      141.354
+     Step length set to   1.00000
+     Final RMS Misfit:        2.66
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  17
+
+
+ Measurements read:   746     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.34569E+02
+
+   Iteration   1
+     Initial RMS Misfit:         9.09       Number of data ignored:     0
+     Alpha:         434.230   RMS Misfit:        1.47  Roughness:        2.897
+     Alpha:         201.552   RMS Misfit:        1.55  Roughness:        4.136
+     Step length set to   1.00000
+     Final RMS Misfit:        1.47
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  18
+
+
+ Measurements read:   750     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.34763E+02
+
+   Iteration   1
+     Initial RMS Misfit:         9.24       Number of data ignored:     0
+     Alpha:         441.769   RMS Misfit:        1.48  Roughness:        2.514
+     Alpha:         205.051   RMS Misfit:        1.51  Roughness:        3.644
+     Step length set to   1.00000
+     Final RMS Misfit:        1.48
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  19
+
+
+ Measurements read:   752     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.35354E+02
+
+   Iteration   1
+     Initial RMS Misfit:         9.60       Number of data ignored:     0
+     Alpha:         434.680   RMS Misfit:        1.64  Roughness:        3.090
+     Alpha:         201.761   RMS Misfit:        1.58  Roughness:        4.876
+     Alpha:          93.649   RMS Misfit:        1.62  Roughness:        6.746
+     Step length set to   1.00000
+     Final RMS Misfit:        1.58
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  20
+
+
+ Measurements read:   752     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.35618E+02
+
+   Iteration   1
+     Initial RMS Misfit:         9.96       Number of data ignored:     0
+     Alpha:         435.803   RMS Misfit:        1.74  Roughness:        3.189
+     Alpha:         202.282   RMS Misfit:        1.67  Roughness:        5.038
+     Alpha:          93.891   RMS Misfit:        1.69  Roughness:        7.037
+     Step length set to   1.00000
+     Final RMS Misfit:        1.67
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  21
+
+
+ Measurements read:   744     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.36182E+02
+
+   Iteration   1
+     Initial RMS Misfit:        10.56       Number of data ignored:     0
+     Alpha:         432.859   RMS Misfit:        1.86  Roughness:        2.859
+     Alpha:         200.915   RMS Misfit:        1.85  Roughness:        4.161
+     Alpha:          93.257   RMS Misfit:        1.87  Roughness:        5.631
+     Step length set to   1.00000
+     Final RMS Misfit:        1.85
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         1.10       Number of data ignored:     0
+     Alpha:         102.602   RMS Misfit:        0.60  Roughness:        3.745
+     Step length set to   1.00000
+     Final RMS Misfit:        0.60
+     Step length set to   0.12804
+     Final RMS Misfit:        1.00
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  22
+
+
+ Measurements read:   748     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.36678E+02
+
+   Iteration   1
+     Initial RMS Misfit:        11.87       Number of data ignored:     0
+     Alpha:         430.048   RMS Misfit:        2.38  Roughness:        4.712
+     Alpha:         199.610   RMS Misfit:        2.41  Roughness:        6.917
+     Step length set to   1.00000
+     Final RMS Misfit:        2.38
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         1.53       Number of data ignored:     0
+     Alpha:         235.651   RMS Misfit:        0.97  Roughness:        3.852
+     Step length set to   1.00000
+     Final RMS Misfit:        0.97
+
+ Cannot fit quadratic through step lengths
+     Step length set to   1.00000
+     Final RMS Misfit:        0.97
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  23
+
+
+ Measurements read:   728     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.37289E+02
+
+   Iteration   1
+     Initial RMS Misfit:        12.57       Number of data ignored:     0
+     Alpha:         431.896   RMS Misfit:        2.64  Roughness:        4.550
+     Alpha:         200.468   RMS Misfit:        2.69  Roughness:        6.515
+     Step length set to   1.00000
+     Final RMS Misfit:        2.64
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         1.66       Number of data ignored:     0
+     Alpha:         240.272   RMS Misfit:        0.98  Roughness:        3.837
+     Step length set to   1.00000
+     Final RMS Misfit:        0.98
+
+ Cannot fit quadratic through step lengths
+     Step length set to   1.00000
+     Final RMS Misfit:        0.98
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  24
+
+
+ Measurements read:   754     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.38264E+02
+
+   Iteration   1
+     Initial RMS Misfit:        14.72       Number of data ignored:     0
+     Alpha:         422.880   RMS Misfit:        3.77  Roughness:        7.634
+     Alpha:         196.284   RMS Misfit:        3.96  Roughness:       10.851
+     Step length set to   1.00000
+     Final RMS Misfit:        3.77
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         2.22       Number of data ignored:     0
+     Alpha:         247.523   RMS Misfit:        1.23  Roughness:        5.760
+     Alpha:         114.890   RMS Misfit:        1.06  Roughness:        7.641
+     Alpha:          53.327   RMS Misfit:        0.94  Roughness:        9.950
+     Step length set to   1.00000
+     Final RMS Misfit:        0.94
+     Step length set to   0.84900
+     Final RMS Misfit:        1.01
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  25
+
+
+ Measurements read:   742     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.38411E+02
+
+   Iteration   1
+     Initial RMS Misfit:        15.07       Number of data ignored:     0
+     Alpha:         424.411   RMS Misfit:        3.97  Roughness:        8.137
+     Alpha:         196.994   RMS Misfit:        4.18  Roughness:       11.601
+     Step length set to   1.00000
+     Final RMS Misfit:        3.97
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         2.34       Number of data ignored:     0
+     Alpha:         250.554   RMS Misfit:        1.31  Roughness:        6.072
+     Alpha:         116.297   RMS Misfit:        1.12  Roughness:        8.111
+     Alpha:          53.980   RMS Misfit:        1.00  Roughness:       10.696
+     Alpha:          25.055   RMS Misfit:        0.92  Roughness:       14.085
+     Step length set to   1.00000
+     Final RMS Misfit:        0.92
+     Step length set to   0.80825
+     Final RMS Misfit:        1.03
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  26
+
+
+ Measurements read:   708     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.39405E+02
+
+   Iteration   1
+     Initial RMS Misfit:        17.42       Number of data ignored:     0
+     Alpha:         415.074   RMS Misfit:        5.44  Roughness:        9.356
+     Alpha:         192.660   RMS Misfit:        5.72  Roughness:       13.410
+     Step length set to   1.00000
+     Final RMS Misfit:        5.44
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         3.08       Number of data ignored:     0
+     Alpha:         255.698   RMS Misfit:        1.54  Roughness:        6.679
+     Alpha:         118.684   RMS Misfit:        1.36  Roughness:        8.979
+     Alpha:          55.088   RMS Misfit:        1.23  Roughness:       12.048
+     Alpha:          25.570   RMS Misfit:        1.15  Roughness:       16.293
+     Alpha:          11.868   RMS Misfit:        1.12  Roughness:       22.123
+     Alpha:           5.509   RMS Misfit:        1.16  Roughness:       30.339
+     Step length set to   1.00000
+     Final RMS Misfit:        1.12
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  27
+
+
+ Measurements read:   700     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.40288E+02
+
+   Iteration   1
+     Initial RMS Misfit:        18.89       Number of data ignored:     0
+     Alpha:         408.413   RMS Misfit:        6.46  Roughness:       12.123
+     Alpha:         189.568   RMS Misfit:        6.88  Roughness:       17.342
+     Step length set to   1.00000
+     Final RMS Misfit:        6.46
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         3.58       Number of data ignored:     0
+     Alpha:         257.048   RMS Misfit:        1.68  Roughness:        8.304
+     Alpha:         119.311   RMS Misfit:        1.48  Roughness:       11.023
+     Alpha:          55.379   RMS Misfit:        1.35  Roughness:       14.659
+     Alpha:          25.705   RMS Misfit:        1.26  Roughness:       19.663
+     Alpha:          11.931   RMS Misfit:        1.24  Roughness:       26.382
+     Alpha:           5.538   RMS Misfit:        1.32  Roughness:       35.767
+     Step length set to   1.00000
+     Final RMS Misfit:        1.24
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  28
+
+
+ Measurements read:   700     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.41026E+02
+
+   Iteration   1
+     Initial RMS Misfit:        20.03       Number of data ignored:     0
+     Alpha:         403.220   RMS Misfit:        7.42  Roughness:       13.943
+     Alpha:         187.158   RMS Misfit:        7.92  Roughness:       20.019
+     Step length set to   1.00000
+     Final RMS Misfit:        7.42
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         4.04       Number of data ignored:     0
+     Alpha:         258.112   RMS Misfit:        1.81  Roughness:        9.294
+     Alpha:         119.805   RMS Misfit:        1.62  Roughness:       12.293
+     Alpha:          55.608   RMS Misfit:        1.48  Roughness:       16.371
+     Alpha:          25.811   RMS Misfit:        1.39  Roughness:       22.073
+     Alpha:          11.980   RMS Misfit:        1.38  Roughness:       29.827
+     Alpha:           5.561   RMS Misfit:        1.47  Roughness:       40.841
+     Step length set to   1.00000
+     Final RMS Misfit:        1.38
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  29
+
+
+ Measurements read:   676     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.42613E+02
+
+   Iteration   1
+     Initial RMS Misfit:        23.05       Number of data ignored:     0
+     Alpha:         389.500   RMS Misfit:       10.32  Roughness:       18.846
+     Alpha:         180.790   RMS Misfit:       11.04  Roughness:       27.303
+     Step length set to   1.00000
+     Final RMS Misfit:       10.32
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         5.40       Number of data ignored:     0
+     Alpha:         259.000   RMS Misfit:        2.22  Roughness:       11.824
+     Alpha:         120.217   RMS Misfit:        2.02  Roughness:       15.575
+     Alpha:          55.800   RMS Misfit:        1.88  Roughness:       20.861
+     Alpha:          25.900   RMS Misfit:        1.79  Roughness:       28.465
+     Alpha:          12.022   RMS Misfit:        1.79  Roughness:       39.101
+     Step length set to   1.00000
+     Final RMS Misfit:        1.79
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         1.02       Number of data ignored:     0
+     Alpha:          12.984   RMS Misfit:        0.93  Roughness:       28.000
+     Step length set to   1.00000
+     Final RMS Misfit:        0.93
+     Step length set to   0.08904
+     Final RMS Misfit:        1.00
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  30
+
+
+ Measurements read:   674     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.43169E+02
+
+   Iteration   1
+     Initial RMS Misfit:        24.14       Number of data ignored:     0
+     Alpha:         384.089   RMS Misfit:       11.67  Roughness:       20.897
+     Alpha:         178.278   RMS Misfit:       12.50  Roughness:       30.280
+     Step length set to   1.00000
+     Final RMS Misfit:       11.67
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         5.97       Number of data ignored:     0
+     Alpha:         258.641   RMS Misfit:        2.36  Roughness:       12.839
+     Alpha:         120.050   RMS Misfit:        2.16  Roughness:       16.848
+     Alpha:          55.722   RMS Misfit:        2.02  Roughness:       22.536
+     Alpha:          25.864   RMS Misfit:        1.94  Roughness:       30.762
+     Alpha:          12.005   RMS Misfit:        1.95  Roughness:       42.399
+     Step length set to   1.00000
+     Final RMS Misfit:        1.94
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         1.09       Number of data ignored:     0
+     Alpha:          13.129   RMS Misfit:        1.00  Roughness:       29.727
+     Step length set to   1.00000
+     Final RMS Misfit:        1.00
+
+ Cannot fit quadratic through step lengths
+     Step length set to   1.00000
+     Final RMS Misfit:        1.00
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  31
+
+
+ Measurements read:   656     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.43810E+02
+
+   Iteration   1
+     Initial RMS Misfit:        25.66       Number of data ignored:     0
+     Alpha:         378.452   RMS Misfit:       13.50  Roughness:       23.423
+     Alpha:         175.662   RMS Misfit:       14.46  Roughness:       34.077
+     Step length set to   1.00000
+     Final RMS Misfit:       13.50
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         6.81       Number of data ignored:     0
+     Alpha:         258.967   RMS Misfit:        2.58  Roughness:       14.150
+     Alpha:         120.202   RMS Misfit:        2.39  Roughness:       18.475
+     Alpha:          55.793   RMS Misfit:        2.25  Roughness:       24.639
+     Alpha:          25.897   RMS Misfit:        2.16  Roughness:       33.618
+     Alpha:          12.020   RMS Misfit:        2.18  Roughness:       46.579
+     Step length set to   1.00000
+     Final RMS Misfit:        2.16
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         1.23       Number of data ignored:     0
+     Alpha:          13.399   RMS Misfit:        1.11  Roughness:       32.143
+     Alpha:           6.219   RMS Misfit:        1.02  Roughness:       44.714
+     Alpha:           2.887   RMS Misfit:        1.03  Roughness:       65.135
+     Step length set to   1.00000
+     Final RMS Misfit:        1.02
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  32
+
+
+ Measurements read:   646     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.44473E+02
+
+   Iteration   1
+     Initial RMS Misfit:        26.68       Number of data ignored:     0
+     Alpha:         374.193   RMS Misfit:       14.82  Roughness:       25.377
+     Alpha:         173.685   RMS Misfit:       15.88  Roughness:       36.977
+     Step length set to   1.00000
+     Final RMS Misfit:       14.82
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         7.41       Number of data ignored:     0
+     Alpha:         258.613   RMS Misfit:        2.74  Roughness:       15.124
+     Alpha:         120.038   RMS Misfit:        2.55  Roughness:       19.696
+     Alpha:          55.716   RMS Misfit:        2.40  Roughness:       26.302
+     Alpha:          25.861   RMS Misfit:        2.32  Roughness:       36.092
+     Alpha:          12.004   RMS Misfit:        2.36  Roughness:       50.467
+     Step length set to   1.00000
+     Final RMS Misfit:        2.32
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         1.33       Number of data ignored:     0
+     Alpha:          13.534   RMS Misfit:        1.19  Roughness:       34.034
+     Alpha:           6.282   RMS Misfit:        1.09  Roughness:       48.089
+     Alpha:           2.916   RMS Misfit:        1.10  Roughness:       71.143
+     Step length set to   1.00000
+     Final RMS Misfit:        1.09
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  33
+
+
+ Measurements read:   620     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.46757E+02
+
+   Iteration   1
+     Initial RMS Misfit:        28.29       Number of data ignored:     0
+     Alpha:         362.709   RMS Misfit:       18.15  Roughness:       31.165
+     Alpha:         168.354   RMS Misfit:       19.47  Roughness:       44.683
+     Step length set to   1.00000
+     Final RMS Misfit:       18.15
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:         8.75       Number of data ignored:     0
+     Alpha:         255.920   RMS Misfit:        3.11  Roughness:       17.326
+     Alpha:         118.788   RMS Misfit:        2.94  Roughness:       22.216
+     Alpha:          55.136   RMS Misfit:        2.83  Roughness:       29.434
+     Alpha:          25.592   RMS Misfit:        2.81  Roughness:       40.589
+     Alpha:          11.879   RMS Misfit:        2.96  Roughness:       58.427
+     Step length set to   1.00000
+     Final RMS Misfit:        2.81
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         1.62       Number of data ignored:     0
+     Alpha:          13.817   RMS Misfit:        1.44  Roughness:       36.033
+     Alpha:           6.413   RMS Misfit:        1.31  Roughness:       52.863
+     Alpha:           2.977   RMS Misfit:        1.35  Roughness:       82.576
+     Step length set to   1.00000
+     Final RMS Misfit:        1.31
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  34
+
+
+ Measurements read:   618     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.47365E+02
+
+   Iteration   1
+     Initial RMS Misfit:        32.99       Number of data ignored:     0
+     Alpha:         345.714   RMS Misfit:       25.11  Roughness:       42.937
+     Alpha:         160.466   RMS Misfit:       26.96  Roughness:       62.741
+     Step length set to   1.00000
+     Final RMS Misfit:       25.11
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:        11.82       Number of data ignored:     0
+     Alpha:         251.464   RMS Misfit:        3.45  Roughness:       22.887
+     Alpha:         116.719   RMS Misfit:        3.27  Roughness:       29.049
+     Alpha:          54.176   RMS Misfit:        3.14  Roughness:       38.075
+     Alpha:          25.146   RMS Misfit:        3.11  Roughness:       51.416
+     Alpha:          11.672   RMS Misfit:        3.25  Roughness:       71.263
+     Step length set to   1.00000
+     Final RMS Misfit:        3.11
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         1.86       Number of data ignored:     0
+     Alpha:          13.818   RMS Misfit:        1.58  Roughness:       44.138
+     Alpha:           6.414   RMS Misfit:        1.43  Roughness:       63.808
+     Alpha:           2.977   RMS Misfit:        1.49  Roughness:       98.577
+     Step length set to   1.00000
+     Final RMS Misfit:        1.43
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  35
+
+
+ Measurements read:   604     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.48946E+02
+
+   Iteration   1
+     Initial RMS Misfit:        35.89       Number of data ignored:     0
+     Alpha:         334.230   RMS Misfit:       31.29  Roughness:       51.270
+     Alpha:         155.136   RMS Misfit:       33.59  Roughness:       75.113
+     Step length set to   1.00000
+     Final RMS Misfit:       31.29
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:        14.48       Number of data ignored:     0
+     Alpha:         248.338   RMS Misfit:        4.03  Roughness:       26.374
+     Alpha:         115.268   RMS Misfit:        3.85  Roughness:       33.541
+     Alpha:          53.503   RMS Misfit:        3.71  Roughness:       44.365
+     Alpha:          24.834   RMS Misfit:        3.67  Roughness:       60.688
+     Alpha:          11.527   RMS Misfit:        3.85  Roughness:       85.402
+     Step length set to   1.00000
+     Final RMS Misfit:        3.67
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         2.23       Number of data ignored:     0
+     Alpha:          13.987   RMS Misfit:        1.87  Roughness:       49.128
+     Alpha:           6.492   RMS Misfit:        1.70  Roughness:       72.421
+     Alpha:           3.013   RMS Misfit:        1.81  Roughness:      115.572
+     Step length set to   1.00000
+     Final RMS Misfit:        1.70
+     Updated data weights
+
+   Iteration   4
+     Initial RMS Misfit:         1.09       Number of data ignored:     0
+     Alpha:           3.286   RMS Misfit:        1.00  Roughness:       78.123
+     Alpha:           1.525   RMS Misfit:        1.20  Roughness:      115.175
+     Step length set to   1.00000
+     Final RMS Misfit:        1.00
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  36
+
+
+ Measurements read:   538     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.50951E+02
+
+   Iteration   1
+     Initial RMS Misfit:        40.03       Number of data ignored:     0
+     Alpha:         325.703   RMS Misfit:       38.22  Roughness:       55.875
+     Alpha:         151.178   RMS Misfit:       40.60  Roughness:       82.808
+     Step length set to   1.00000
+     Final RMS Misfit:       38.22
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:        18.37       Number of data ignored:     0
+     Alpha:         247.510   RMS Misfit:        4.81  Roughness:       28.410
+     Alpha:         114.884   RMS Misfit:        4.64  Roughness:       35.858
+     Alpha:          53.324   RMS Misfit:        4.50  Roughness:       47.107
+     Alpha:          24.751   RMS Misfit:        4.44  Roughness:       64.720
+     Alpha:          11.488   RMS Misfit:        4.59  Roughness:       93.015
+     Step length set to   1.00000
+     Final RMS Misfit:        4.44
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         2.78       Number of data ignored:     0
+     Alpha:          14.335   RMS Misfit:        2.27  Roughness:       52.562
+     Alpha:           6.654   RMS Misfit:        2.12  Roughness:       79.579
+     Alpha:           3.088   RMS Misfit:        2.40  Roughness:      131.816
+     Step length set to   1.00000
+     Final RMS Misfit:        2.12
+     Updated data weights
+
+   Iteration   4
+     Initial RMS Misfit:         1.35       Number of data ignored:     0
+     Alpha:           3.472   RMS Misfit:        1.24  Roughness:       85.684
+     Alpha:           1.612   RMS Misfit:        1.47  Roughness:      130.635
+     Step length set to   1.00000
+     Final RMS Misfit:        1.24
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  37
+
+
+ Measurements read:   504     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.50673E+02
+
+   Iteration   1
+     Initial RMS Misfit:        40.79       Number of data ignored:     0
+     Alpha:         325.675   RMS Misfit:       38.15  Roughness:       55.782
+     Alpha:         151.165   RMS Misfit:       40.42  Roughness:       83.141
+     Step length set to   1.00000
+     Final RMS Misfit:       38.15
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:        18.72       Number of data ignored:     0
+     Alpha:         247.635   RMS Misfit:        5.01  Roughness:       28.266
+     Alpha:         114.942   RMS Misfit:        4.83  Roughness:       35.640
+     Alpha:          53.351   RMS Misfit:        4.69  Roughness:       46.757
+     Alpha:          24.764   RMS Misfit:        4.63  Roughness:       64.236
+     Alpha:          11.494   RMS Misfit:        4.81  Roughness:       92.533
+     Step length set to   1.00000
+     Final RMS Misfit:        4.63
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         2.92       Number of data ignored:     0
+     Alpha:          14.436   RMS Misfit:        2.44  Roughness:       52.406
+     Alpha:           6.701   RMS Misfit:        2.29  Roughness:       78.906
+     Alpha:           3.110   RMS Misfit:        2.60  Roughness:      131.012
+     Step length set to   1.00000
+     Final RMS Misfit:        2.29
+     Updated data weights
+
+   Iteration   4
+     Initial RMS Misfit:         1.49       Number of data ignored:     0
+     Alpha:           3.546   RMS Misfit:        1.34  Roughness:       85.325
+     Alpha:           1.646   RMS Misfit:        1.59  Roughness:      132.417
+     Step length set to   1.00000
+     Final RMS Misfit:        1.34
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  38
+
+
+ Measurements read:   508     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.50894E+02
+
+   Iteration   1
+     Initial RMS Misfit:        41.03       Number of data ignored:     0
+     Alpha:         323.794   RMS Misfit:       38.54  Roughness:       58.258
+     Alpha:         150.292   RMS Misfit:       40.75  Roughness:       86.748
+     Step length set to   1.00000
+     Final RMS Misfit:       38.54
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:        19.02       Number of data ignored:     0
+     Alpha:         246.593   RMS Misfit:        4.97  Roughness:       29.044
+     Alpha:         114.458   RMS Misfit:        4.77  Roughness:       36.668
+     Alpha:          53.127   RMS Misfit:        4.61  Roughness:       48.184
+     Alpha:          24.659   RMS Misfit:        4.53  Roughness:       66.273
+     Alpha:          11.446   RMS Misfit:        4.77  Roughness:       95.230
+     Step length set to   1.00000
+     Final RMS Misfit:        4.53
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         2.82       Number of data ignored:     0
+     Alpha:          14.299   RMS Misfit:        2.42  Roughness:       53.572
+     Alpha:           6.637   RMS Misfit:        2.27  Roughness:       80.422
+     Alpha:           3.081   RMS Misfit:        2.56  Roughness:      131.278
+     Step length set to   1.00000
+     Final RMS Misfit:        2.27
+     Updated data weights
+
+   Iteration   4
+     Initial RMS Misfit:         1.46       Number of data ignored:     0
+     Alpha:           3.504   RMS Misfit:        1.32  Roughness:       88.634
+     Alpha:           1.626   RMS Misfit:        1.61  Roughness:      135.315
+     Step length set to   1.00000
+     Final RMS Misfit:        1.32
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  39
+
+
+ Measurements read:   466     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.51558E+02
+
+   Iteration   1
+     Initial RMS Misfit:        42.65       Number of data ignored:     0
+     Alpha:         318.852   RMS Misfit:       40.81  Roughness:       59.024
+     Alpha:         147.998   RMS Misfit:       43.10  Roughness:       88.723
+     Step length set to   1.00000
+     Final RMS Misfit:       40.81
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:        20.57       Number of data ignored:     0
+     Alpha:         244.471   RMS Misfit:        5.50  Roughness:       29.634
+     Alpha:         113.473   RMS Misfit:        5.30  Roughness:       37.564
+     Alpha:          52.670   RMS Misfit:        5.15  Roughness:       49.408
+     Alpha:          24.447   RMS Misfit:        5.08  Roughness:       67.753
+     Alpha:          11.347   RMS Misfit:        5.28  Roughness:       97.025
+     Step length set to   1.00000
+     Final RMS Misfit:        5.08
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         3.18       Number of data ignored:     0
+     Alpha:          14.399   RMS Misfit:        2.63  Roughness:       53.710
+     Alpha:           6.683   RMS Misfit:        2.53  Roughness:       79.554
+     Alpha:           3.102   RMS Misfit:        2.89  Roughness:      128.138
+     Step length set to   1.00000
+     Final RMS Misfit:        2.53
+     Updated data weights
+
+   Iteration   4
+     Initial RMS Misfit:         1.62       Number of data ignored:     0
+     Alpha:           3.578   RMS Misfit:        1.43  Roughness:       85.530
+     Alpha:           1.661   RMS Misfit:        1.67  Roughness:      130.682
+     Step length set to   1.00000
+     Final RMS Misfit:        1.43
+     Updated data weights
+
+   Iteration   5
+     Initial RMS Misfit:         1.02       Number of data ignored:     0
+     Alpha:           1.795   RMS Misfit:        1.04  Roughness:       94.901
+     Alpha:           0.833   RMS Misfit:        1.14  Roughness:      148.587
+     Step length set to   0.50000
+     Final RMS Misfit:        0.96
+     Step length set to   0.10281
+     Final RMS Misfit:        1.00
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  40
+
+
+ Measurements read:   468     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.52165E+02
+
+   Iteration   1
+     Initial RMS Misfit:        43.93       Number of data ignored:     0
+     Alpha:         313.507   RMS Misfit:       44.59  Roughness:       64.948
+     Alpha:         145.517   RMS Misfit:       46.72  Roughness:       97.585
+     Step length set to   0.50000
+     Final RMS Misfit:       16.58
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:        12.74       Number of data ignored:     0
+     Alpha:         223.990   RMS Misfit:        4.65  Roughness:       25.092
+     Alpha:         103.967   RMS Misfit:        4.28  Roughness:       35.238
+     Alpha:          48.257   RMS Misfit:        4.08  Roughness:       50.997
+     Alpha:          22.399   RMS Misfit:        4.18  Roughness:       75.502
+     Step length set to   1.00000
+     Final RMS Misfit:        4.08
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         2.50       Number of data ignored:     0
+     Alpha:          27.431   RMS Misfit:        2.24  Roughness:       47.882
+     Alpha:          12.732   RMS Misfit:        2.06  Roughness:       66.905
+     Alpha:           5.910   RMS Misfit:        2.14  Roughness:       98.065
+     Step length set to   1.00000
+     Final RMS Misfit:        2.06
+     Updated data weights
+
+   Iteration   4
+     Initial RMS Misfit:         1.37       Number of data ignored:     0
+     Alpha:           6.656   RMS Misfit:        1.30  Roughness:       70.899
+     Alpha:           3.089   RMS Misfit:        1.39  Roughness:      100.792
+     Step length set to   1.00000
+     Final RMS Misfit:        1.30
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  41
+
+
+ Measurements read:   442     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.53253E+02
+
+   Iteration   1
+     Initial RMS Misfit:        46.93       Number of data ignored:     0
+     Alpha:         300.729   RMS Misfit:       51.72  Roughness:       69.808
+     Alpha:         139.586   RMS Misfit:       53.82  Roughness:      105.348
+     Step length set to   0.50000
+     Final RMS Misfit:       17.11
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:        13.23       Number of data ignored:     0
+     Alpha:         214.664   RMS Misfit:        4.80  Roughness:       25.552
+     Alpha:          99.638   RMS Misfit:        4.41  Roughness:       36.213
+     Alpha:          46.248   RMS Misfit:        4.27  Roughness:       53.509
+     Alpha:          21.466   RMS Misfit:        4.76  Roughness:       81.343
+     Step length set to   1.00000
+     Final RMS Misfit:        4.27
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         2.71       Number of data ignored:     0
+     Alpha:          26.531   RMS Misfit:        2.48  Roughness:       50.895
+     Alpha:          12.315   RMS Misfit:        2.28  Roughness:       72.991
+     Alpha:           5.716   RMS Misfit:        2.52  Roughness:      109.011
+     Step length set to   1.00000
+     Final RMS Misfit:        2.28
+     Updated data weights
+
+   Iteration   4
+     Initial RMS Misfit:         1.55       Number of data ignored:     0
+     Alpha:           6.544   RMS Misfit:        1.47  Roughness:       78.642
+     Alpha:           3.037   RMS Misfit:        1.63  Roughness:      112.501
+     Step length set to   1.00000
+     Final RMS Misfit:        1.47
+     Updated data weights
+
+   Iteration   5
+     Initial RMS Misfit:         1.06       Number of data ignored:     0
+     Alpha:           3.300   RMS Misfit:        1.06  Roughness:       85.182
+     Alpha:           1.532   RMS Misfit:        1.05  Roughness:      122.206
+     Alpha:           0.711   RMS Misfit:        1.78  Roughness:      181.612
+     Step length set to   1.00000
+     Final RMS Misfit:        1.05
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  42
+
+
+ Measurements read:   428     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.54616E+02
+
+   Iteration   1
+     Initial RMS Misfit:        48.42       Number of data ignored:     0
+     Alpha:         297.827   RMS Misfit:       55.48  Roughness:       70.911
+     Alpha:         138.239   RMS Misfit:       57.52  Roughness:      106.950
+     Step length set to   0.50000
+     Final RMS Misfit:       17.32
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:        13.42       Number of data ignored:     0
+     Alpha:         212.417   RMS Misfit:        4.72  Roughness:       25.642
+     Alpha:          98.595   RMS Misfit:        4.32  Roughness:       36.367
+     Alpha:          45.764   RMS Misfit:        4.23  Roughness:       53.687
+     Alpha:          21.242   RMS Misfit:        4.88  Roughness:       81.681
+     Step length set to   1.00000
+     Final RMS Misfit:        4.23
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         2.73       Number of data ignored:     0
+     Alpha:          26.248   RMS Misfit:        2.47  Roughness:       49.853
+     Alpha:          12.183   RMS Misfit:        2.27  Roughness:       71.657
+     Alpha:           5.655   RMS Misfit:        2.54  Roughness:      108.341
+     Step length set to   1.00000
+     Final RMS Misfit:        2.27
+     Updated data weights
+
+   Iteration   4
+     Initial RMS Misfit:         1.54       Number of data ignored:     0
+     Alpha:           6.460   RMS Misfit:        1.45  Roughness:       75.900
+     Alpha:           2.999   RMS Misfit:        1.65  Roughness:      110.016
+     Step length set to   1.00000
+     Final RMS Misfit:        1.45
+     Updated data weights
+
+   Iteration   5
+     Initial RMS Misfit:         1.04       Number of data ignored:     0
+     Alpha:           3.246   RMS Misfit:        1.06  Roughness:       80.842
+     Alpha:           1.507   RMS Misfit:        1.03  Roughness:      118.277
+     Alpha:           0.699   RMS Misfit:        1.71  Roughness:      176.163
+     Step length set to   1.00000
+     Final RMS Misfit:        1.03
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  43
+
+
+ Measurements read:   402     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.55489E+02
+
+   Iteration   1
+     Initial RMS Misfit:        51.07       Number of data ignored:     0
+     Alpha:         291.548   RMS Misfit:       62.28  Roughness:       74.639
+     Alpha:         135.324   RMS Misfit:       64.39  Roughness:      112.613
+     Step length set to   0.50000
+     Final RMS Misfit:       17.84
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:        13.91       Number of data ignored:     0
+     Alpha:         207.941   RMS Misfit:        4.84  Roughness:       26.027
+     Alpha:          96.518   RMS Misfit:        4.46  Roughness:       36.177
+     Alpha:          44.799   RMS Misfit:        4.37  Roughness:       52.302
+     Alpha:          20.794   RMS Misfit:        4.89  Roughness:       78.691
+     Step length set to   1.00000
+     Final RMS Misfit:        4.37
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         2.77       Number of data ignored:     0
+     Alpha:          25.698   RMS Misfit:        2.49  Roughness:       48.286
+     Alpha:          11.928   RMS Misfit:        2.35  Roughness:       68.828
+     Alpha:           5.536   RMS Misfit:        2.75  Roughness:      104.164
+     Step length set to   1.00000
+     Final RMS Misfit:        2.35
+     Updated data weights
+
+   Iteration   4
+     Initial RMS Misfit:         1.56       Number of data ignored:     0
+     Alpha:           6.335   RMS Misfit:        1.47  Roughness:       71.618
+     Alpha:           2.940   RMS Misfit:        1.64  Roughness:      105.151
+     Step length set to   1.00000
+     Final RMS Misfit:        1.47
+     Updated data weights
+
+   Iteration   5
+     Initial RMS Misfit:         1.04       Number of data ignored:     0
+     Alpha:           3.186   RMS Misfit:        1.07  Roughness:       76.435
+     Alpha:           1.479   RMS Misfit:        1.06  Roughness:      112.575
+     Alpha:           0.686   RMS Misfit:        1.86  Roughness:      171.482
+     Step length set to   0.50000
+     Final RMS Misfit:        0.95
+     Step length set to   0.16037
+     Final RMS Misfit:        1.00
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  44
+
+
+ Measurements read:   286     Measurements rejected:     0
+   Geometric mean of apparent resistivities:  0.59408E+02
+
+   Iteration   1
+     Initial RMS Misfit:        60.15       Number of data ignored:     0
+     Alpha:         262.837   RMS Misfit:       86.28  Roughness:       74.699
+     Alpha:         121.998   RMS Misfit:       88.47  Roughness:      112.108
+     Step length set to   0.50000
+     Final RMS Misfit:       19.61
+     Updated data weights
+
+   Iteration   2
+     Initial RMS Misfit:        16.11       Number of data ignored:     0
+     Alpha:         188.371   RMS Misfit:        6.06  Roughness:       24.019
+     Alpha:          87.434   RMS Misfit:        5.70  Roughness:       34.277
+     Alpha:          40.583   RMS Misfit:        5.61  Roughness:       54.311
+     Alpha:          18.837   RMS Misfit:        6.67  Roughness:       94.170
+     Step length set to   1.00000
+     Final RMS Misfit:        5.61
+     Updated data weights
+
+   Iteration   3
+     Initial RMS Misfit:         3.55       Number of data ignored:     0
+     Alpha:          23.911   RMS Misfit:        3.15  Roughness:       52.605
+     Alpha:          11.099   RMS Misfit:        2.98  Roughness:       81.876
+     Alpha:           5.152   RMS Misfit:        3.74  Roughness:      123.165
+     Step length set to   1.00000
+     Final RMS Misfit:        2.98
+     Updated data weights
+
+   Iteration   4
+     Initial RMS Misfit:         2.00       Number of data ignored:     0
+     Alpha:           6.071   RMS Misfit:        1.82  Roughness:       87.783
+     Alpha:           2.818   RMS Misfit:        2.05  Roughness:      123.369
+     Step length set to   1.00000
+     Final RMS Misfit:        1.82
+     Updated data weights
+
+   Iteration   5
+     Initial RMS Misfit:         1.27       Number of data ignored:     0
+     Alpha:           3.131   RMS Misfit:        1.31  Roughness:       95.420
+     Alpha:           1.453   RMS Misfit:        1.31  Roughness:      130.670
+     Step length set to   0.50000
+     Final RMS Misfit:        1.17
+     Attempted to update data weights and caused overshoot
+     treating as converged
+
+ Solution converged - Outputing results to file
+
+ Calculating sensitivity map
+
+
+ Processing dataset  45
+
+
+ End of data:  Terminating
+
+
+                     Timing Summary
+                     ==============
+     Total time taken:                               253. s
+     Percent time taken forming element equations:    0.4 %
+     Percent time taken solving forward  equations:  47.0 %
+     Percent time taken forming Jacobian:             0.9 %
+     Percent time taken solving inverse equations:   39.6 %
+     Percent time taken calculating res. matrix:      0.1 %
+
+                     Timing Details
+                     ==============
+     Number of calls to form element equations:      4810
+     Average time taken in call:                      0.0 s
+     Number of calls to solve forward equations:    *****
+     Average time taken in call:                      0.0 s
+     Number of calls to form Jacobian:                105
+     Average time taken in call:                      0.0 s
+     Number of calls to solve inverse equations:      277
+     Average time taken in call:                      0.4 s
+     Number of calls to calculate res. matrix:         43
+     Average time taken in call:                      0.0 s
+
